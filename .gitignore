@@ -1,0 +1,21 @@
+# Project-internal AI workflow notes — not for the public repo
+CLAUDE.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor junk
+*.swp
+*~
+.vscode/
+
+# Power BI temp/lock files
+~$*.pbix
+*.pbix.tmp
+
+# SQLite temp files (journal/WAL — not the database itself)
+*.db-journal
+*.db-wal
+*.db-shm

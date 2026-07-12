@@ -1,0 +1,25 @@
+rate_id,from_currency,to_currency,exchange_rate,rate_type,effective_date,expiry_date,period,source,created_by,notes
+FX-2024-0001,UYU,USD,0.0253,Fixed,2024-07-01,2024-07-31,JUL-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0002,BRL,USD,0.1724,Fixed,2024-07-01,2024-07-31,JUL-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0003,UYU,USD,0.0253,Fixed,2024-08-01,2024-08-31,AUG-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0004,BRL,USD,0.1724,Fixed,2024-08-01,2024-08-31,AUG-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0005,UYU,USD,0.0253,Fixed,2024-09-01,2024-09-30,SEP-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0006,BRL,USD,0.1724,Fixed,2024-09-01,2024-09-30,SEP-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0007,UYU,USD,0.0253,Fixed,2024-10-01,2024-10-31,OCT-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0008,BRL,USD,0.1724,Fixed,2024-10-01,2024-10-31,OCT-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0009,UYU,USD,0.0253,Fixed,2024-11-01,2024-11-30,NOV-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0010,BRL,USD,0.1724,Fixed,2024-11-01,2024-11-30,NOV-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0011,UYU,USD,0.0253,Fixed,2024-12-01,2024-12-31,DEC-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2024-0012,BRL,USD,0.1724,Fixed,2024-12-01,2024-12-31,DEC-2024,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0013,UYU,USD,0.0253,Fixed,2025-01-01,2025-01-31,JAN-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0014,BRL,USD,0.1724,Fixed,2025-01-01,2025-01-31,JAN-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0015,UYU,USD,0.0253,Fixed,2025-02-01,2025-02-28,FEB-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0016,BRL,USD,0.1724,Fixed,2025-02-01,2025-02-28,FEB-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0017,UYU,USD,0.0253,Fixed,2025-03-01,2025-03-31,MAR-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0018,BRL,USD,0.1724,Fixed,2025-03-01,2025-03-31,MAR-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0019,UYU,USD,0.0253,Fixed,2025-04-01,2025-04-30,APR-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0020,BRL,USD,0.1724,Fixed,2025-04-01,2025-04-30,APR-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0021,UYU,USD,0.0253,Fixed,2025-05-01,2025-05-31,MAY-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0022,BRL,USD,0.1724,Fixed,2025-05-01,2025-05-31,MAY-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0023,UYU,USD,0.0253,Fixed,2025-06-01,2025-06-30,JUN-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief
+FX-2025-0024,BRL,USD,0.1724,Fixed,2025-06-01,2025-06-30,JUN-2025,Internal Fixed Rate,Nexcore AR Analytics Build,Fixed monthly rate per approved project brief

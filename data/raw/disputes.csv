@@ -1,0 +1,21 @@
+dispute_id,invoice_id,customer_id,dispute_date,dispute_amount,currency,dispute_amount_usd,dispute_reason,dispute_status,resolution_date,resolution_type,resolved_amount,credit_memo_issued,credit_memo_id,assigned_to,aging_days,notes,created_by
+DIS-2024-0001,NXC-2024-0219,CUST-010,2024-08-23,4398.27,USD,4398.27,DUPLICATE,Escalated,,,,0,,AR Dispute Desk,311,Customer asserted duplicate billing; case escalated for document review.,AR Analyst
+DIS-2024-0002,NXC-2024-0135,CUST-005,2024-08-26,777.65,USD,777.65,QUANTITY,Open,,,,0,,AR Dispute Desk,308,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0003,NXC-2024-0136,CUST-005,2024-08-31,522.65,USD,522.65,QUANTITY,Resolved,2024-10-05,CREDIT_ISSUED,522.65,1,CM-2024-0001,AR Dispute Desk,35,Short-paid balance resolved by credit memo CM-2024-0001.,AR Analyst
+DIS-2024-0004,NXC-2024-0207,CUST-009,2024-09-14,261.85,USD,261.85,SHORT_PAY,Resolved,2024-09-22,ACCEPTED,0.0,0,,Credit & Collections,8,Short-pay dispute closed; claim denied and residual balance remains in collections.,AR Analyst
+DIS-2024-0005,NXC-2024-0208,CUST-009,2024-09-21,320.11,USD,320.11,SHORT_PAY,Resolved,2024-09-29,ACCEPTED,0.0,0,,Credit & Collections,8,Short-pay dispute closed; claim denied and residual balance remains in collections.,AR Analyst
+DIS-2024-0006,NXC-2024-0137,CUST-005,2024-09-22,1019.01,USD,1019.01,PRICE,Open,,,,0,,AR Dispute Desk,281,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0007,NXC-2024-0138,CUST-005,2024-10-06,903.29,USD,903.29,QUANTITY,Open,,,,0,,AR Dispute Desk,267,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0008,NXC-2024-0139,CUST-005,2024-10-29,254.31,USD,254.31,PRICE,Open,,,,0,,AR Dispute Desk,244,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0009,NXC-2024-0140,CUST-005,2024-11-02,166.53,USD,166.53,QUANTITY,Resolved,2024-12-09,CREDIT_ISSUED,166.53,1,CM-2024-0002,AR Dispute Desk,37,Short-paid balance resolved by credit memo CM-2024-0002.,AR Analyst
+DIS-2024-0010,NXC-2024-0141,CUST-005,2024-11-24,722.21,USD,722.21,PRICE,Open,,,,0,,AR Dispute Desk,218,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0011,NXC-2024-0142,CUST-005,2024-12-02,120.87,USD,120.87,PRICE,Open,,,,0,,AR Dispute Desk,210,Customer short-paid disputed line items; balance remains under review.,AR Analyst
+DIS-2024-0012,NXC-2024-0230,CUST-010,2024-12-10,3801.19,USD,3801.19,DUPLICATE,Escalated,,,,0,,AR Dispute Desk,202,Customer asserted duplicate billing; case escalated for document review.,AR Analyst
+DIS-2025-0013,NXC-2025-0393,CUST-019,2025-04-12,34814.96,BRL,6002.1,QUALITY,Open,,,,0,,LatAm Dispute Desk,79,Quality and pricing claim remains active with no approved settlement.,AR Analyst
+DIS-2025-0014,NXC-2025-0379,CUST-018,2025-04-15,21140.36,BRL,3644.6,QUANTITY,Open,,,,0,,LatAm Dispute Desk,76,Delivery variance investigation open; payment on hold pending customer confirmation.,AR Analyst
+DIS-2025-0015,NXC-2025-0380,CUST-018,2025-04-25,25492.45,BRL,4394.9,DELIVERY,Open,,,,0,,LatAm Dispute Desk,66,Delivery variance investigation open; payment on hold pending customer confirmation.,AR Analyst
+DIS-2025-0016,NXC-2025-0394,CUST-019,2025-05-12,42101.21,BRL,7258.25,PRICE,Open,,,,0,,LatAm Dispute Desk,49,Quality and pricing claim remains active with no approved settlement.,AR Analyst
+DIS-2025-0017,NXC-2025-0381,CUST-018,2025-05-15,16904.97,BRL,2914.42,DELIVERY,Open,,,,0,,LatAm Dispute Desk,46,Delivery variance investigation open; payment on hold pending customer confirmation.,AR Analyst
+DIS-2025-0018,NXC-2025-0382,CUST-018,2025-05-26,25396.75,BRL,4378.4,DELIVERY,Open,,,,0,,LatAm Dispute Desk,35,Delivery variance investigation open; payment on hold pending customer confirmation.,AR Analyst
+DIS-2025-0019,NXC-2025-0395,CUST-019,2025-06-12,33337.07,BRL,5747.31,PRICE,Open,,,,0,,LatAm Dispute Desk,18,Quality and pricing claim remains active with no approved settlement.,AR Analyst
+DIS-2025-0020,NXC-2025-0383,CUST-018,2025-06-15,14044.87,BRL,2421.34,QUANTITY,Open,,,,0,,LatAm Dispute Desk,15,Delivery variance investigation open; payment on hold pending customer confirmation.,AR Analyst
